@@ -3,8 +3,8 @@ Welcome to the spike-git-crypt wiki!
 ```uml
 @startuml
 
-artifact barista
-artifact shoebill
+node barista
+node shoebill
 
 shoebill --> barista
 
